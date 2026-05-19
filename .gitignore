@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+/logs/
+*.tlog
+*.tlog.raw
+eeprom.bin
+mav.parm
+terrain/
+.env
