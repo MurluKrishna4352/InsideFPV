@@ -13,6 +13,12 @@ Software-In-The-Loop (SITL) simulation of an ArduCopter drone inside
 ### Task 1 – Takeoff, Hover at 10 m, and Land
 ![Task 1 running with MAVProxy map](screenshots/task1_in_flight.png)
 
+### Task 2 – Hover and Yaw 360° (during rotation)
+![Task 2 yaw rotating](screenshots/task2_yaw_rotating.png)
+
+### Task 2 – Yaw Complete and Landing
+![Task 2 yaw complete and landing](screenshots/task2_yaw_complete.png)
+
 ### Simulation Overview
 ![Simulation overview](screenshots/simulation_overview.png)
 
