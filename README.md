@@ -3,6 +3,21 @@
 Software-In-The-Loop (SITL) simulation of an ArduCopter drone inside
 **Gazebo Harmonic** (`gz sim`), controlled via Python + pymavlink.
 
+---
+
+## Simulation in Action
+
+### GPS Lock + MAVProxy Console
+![GPS Lock and pre-arm good](screenshots/mavproxy_gps_lock.png)
+
+### Task 1 – Takeoff, Hover at 10 m, and Land
+![Task 1 running with MAVProxy map](screenshots/task1_in_flight.png)
+
+### Simulation Overview
+![Simulation overview](screenshots/simulation_overview.png)
+
+---
+
 ## Architecture
 
 ```
