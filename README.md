@@ -19,6 +19,12 @@ Software-In-The-Loop (SITL) simulation of an ArduCopter drone inside
 ### Task 2 – Yaw Complete and Landing
 ![Task 2 yaw complete and landing](screenshots/task2_yaw_complete.png)
 
+### Task 3 – Circle Orbit at 15 m (CIRCLE mode active)
+![Task 3 circle orbiting](screenshots/task3_circle_orbiting.png)
+
+### Task 3 – Full Circle Complete + RTL and Landed
+![Task 3 RTL complete](screenshots/task3_rtl_complete.png)
+
 ### Simulation Overview
 ![Simulation overview](screenshots/simulation_overview.png)
 
